@@ -7,3 +7,4 @@ desktop.ini
 # Temporary files and secrets
 *.tmp
 .env
+nodejs-assignment/tic-tac-toe-assignment/node_modules/
